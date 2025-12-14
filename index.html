@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 7</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    
+    /* Estilo do Botão de Áudio */
+    .audio-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3em;
+      color: #CD212A;
+      vertical-align: middle;
+      transition: transform 0.2s, color 0.2s;
+      padding: 0 5px;
+    }
+    .audio-btn:hover {
+        transform: scale(1.2);
+        color: #008C45;
+    }
+    .audio-btn:active {
+        transform: scale(0.9);
+    }
+
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    
+    .gabarito-oculto {
+      background-color: #b21b22;
+      color: #b21b22;
+      border-radius: 4px;
+      padding: 2px 6px;
+      font-weight: bold;
+      transition: color 0.3s, background-color 0.3s;
+      cursor: pointer;
+      border: 1px dashed #b21b22;
+      user-select: none;
+    }
+    .gabarito-oculto:hover {
+      background-color: #fff0f1;
+      color: #b21b22;
+    }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+        font-size: 0.9em;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+        font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Script de Áudio (SpeechSynthesis) -->
+<script>
+    function speak(text) {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'it-IT';
+        utterance.rate = 0.9; 
+        utterance.pitch = 1;
+        const voices = window.speechSynthesis.getVoices();
+        const italianVoice = voices.find(voice => voice.lang.includes('it'));
+        if (italianVoice) {
+            utterance.voice = italianVoice;
+        }
+        window.speechSynthesis.speak(utterance);
+    }
+</script>
+
+<h1>📘 Aula 7: A Rotina Matinal 🇮🇹<br>(La Routine Mattutina)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Buongiorno!</em> Bem-vindo(a) à sétima aula. Hoje vamos explorar um ambiente essencial para o nosso dia a dia: o banheiro (<em>il bagno</em>) e a nossa rotina de higiene pessoal. Falar sobre as ações que fazemos conosco mesmos — como "eu me levanto", "você se veste", "nós nos lavamos" — é fundamental. Para isso, vamos aprender a usar os <strong>verbos reflexivos</strong>, uma categoria de verbos extremamente comum em italiano. Dominá-los é um passo gigante para descrever seu cotidiano com naturalidade. <em>Allora, sei pronto/a per iniziare la giornata con noi?</em> (Então, você está pronto/a para começar o dia conosco?)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: O Banheiro e a Higiene</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>Il bagno</strong> <button class="audio-btn" onclick="speak('Il bagno')">🔊</button></td>
+    <td>O banheiro<br><span class="ipa">/il ˈbaɲ.ɲo/</span><br><span class="pronuncia-guia">(Il BÁ-nho)</span></td>
+    <td><strong>Il sapone</strong> <button class="audio-btn" onclick="speak('Il sapone')">🔊</button></td>
+    <td>O sabonete<br><span class="ipa">/il saˈpo.ne/</span><br><span class="pronuncia-guia">(Il sa-PÔ-ne)</span></td>
+  </tr>
+  <tr>
+    <td><strong>La doccia</strong> <button class="audio-btn" onclick="speak('La doccia')">🔊</button></td>
+    <td>O chuveiro<br><span class="ipa">/la ˈdot.tʃa/</span><br><span class="pronuncia-guia">(La DÓT-tcha)</span></td>
+    <td><strong>Lo shampoo</strong> <button class="audio-btn" onclick="speak('Lo shampoo')">🔊</button></td>
+    <td>O xampu<br><span class="ipa">/lo ʃamˈpo/</span><br><span class="pronuncia-guia">(Lo shám-po)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il lavandino</strong> <button class="audio-btn" onclick="speak('Il lavandino')">🔊</button></td>
+    <td>A pia<br><span class="ipa">/il la.vanˈdi.no/</span><br><span class="pronuncia-guia">(Il la-van-DÍ-no)</span></td>
+    <td><strong>Il dentifricio</strong> <button class="audio-btn" onclick="speak('Il dentifricio')">🔊</button></td>
+    <td>A pasta de dente<br><span class="ipa">/il den.tiˈfri.tʃo/</span><br><span class="pronuncia-guia">(Il den-ti-FRÍ-tcho)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Lo specchio</strong> <button class="audio-btn" onclick="speak('Lo specchio')">🔊</button></td>
+    <td>O espelho<br><span class="ipa">/lo ˈspɛk.kjo/</span><br><span class="pronuncia-guia">(Lo SPÉK-kio)</span></td>
+    <td><strong>Lo spazzolino</strong> <button class="audio-btn" onclick="speak('Lo spazzolino')">🔊</button></td>
+    <td>A escova de dentes<br><span class="ipa">/lo spat.tsoˈli.no/</span><br><span class="pronuncia-guia">(Lo spa-tso-LÍ-no)</span></td>
+  </tr>
+  <tr>
+    <td><strong>L'asciugamano</strong> <button class="audio-btn" onclick="speak('L\'asciugamano')">🔊</button></td>
+    <td>A toalha<br><span class="ipa">/la.ʃu.ɡaˈma.no/</span><br><span class="pronuncia-guia">(La-shu-ga-MÁ-no)</span></td>
+    <td><strong>Il pettine</strong> <button class="audio-btn" onclick="speak('Il pettine')">🔊</button></td>
+    <td>O pente<br><span class="ipa">/il ˈpɛt.ti.ne/</span><br><span class="pronuncia-guia">(Il PÉT-ti-ne)</span></td>
+  </tr>
+   <tr>
+    <td><strong>La vasca da bagno</strong> <button class="audio-btn" onclick="speak('La vasca da bagno')">🔊</button></td>
+    <td>A banheira<br><span class="ipa">/la ˈva.ska da ˈbaɲ.ɲo/</span><br><span class="pronuncia-guia">(La VÁS-ca da BÁ-nho)</span></td>
+    <td><strong>La spazzola</strong> <button class="audio-btn" onclick="speak('La spazzola')">🔊</button></td>
+    <td>A escova (de cabelo)<br><span class="ipa">/la ˈspat.tso.la/</span><br><span class="pronuncia-guia">(La SPÁT-tso-la)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il water</strong> <button class="audio-btn" onclick="speak('Il water')">🔊</button></td>
+    <td>O vaso sanitário<br><span class="ipa">/il ˈva.ter/</span><br><span class="pronuncia-guia">(Il VÁ-ter)</span></td>
+    <td><strong>Il profumo</strong> <button class="audio-btn" onclick="speak('Il profumo')">🔊</button></td>
+    <td>O perfume<br><span class="ipa">/il proˈfu.mo/</span><br><span class="pronuncia-guia">(Il pro-FÚ-mo)</span></td>
+  </tr>
+   <tr>
+    <td><strong>La carta igienica</strong> <button class="audio-btn" onclick="speak('La carta igienica')">🔊</button></td>
+    <td>O papel higiênico<br><span class="ipa">/la ˈkar.ta iˈdʒɛ.ni.ka/</span><br><span class="pronuncia-guia">(La CÁR-ta i-DJÊ-ni-ca)</span></td>
+    <td><strong>Il trucco</strong> <button class="audio-btn" onclick="speak('Il trucco')">🔊</button></td>
+    <td>A maquiagem<br><span class="ipa">/il ˈtruk.ko/</span><br><span class="pronuncia-guia">(Il TRÚK-ko)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il rubinetto</strong> <button class="audio-btn" onclick="speak('Il rubinetto')">🔊</button></td>
+    <td>A torneira<br><span class="ipa">/il ru.biˈnet.to/</span><br><span class="pronuncia-guia">(Il ru-bi-NÉT-to)</span></td>
+    <td><strong>La barba</strong> <button class="audio-btn" onclick="speak('La barba')">🔊</button></td>
+    <td>A barba<br><span class="ipa">/la ˈbar.ba/</span><br><span class="pronuncia-guia">(La BÁR-ba)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il bidet</strong> <button class="audio-btn" onclick="speak('Il bidet')">🔊</button></td>
+    <td>O bidê<br><span class="ipa">/il biˈdɛ/</span><br><span class="pronuncia-guia">(Il bi-DÉ)</span></td>
+    <td><strong>I capelli</strong> <button class="audio-btn" onclick="speak('I capelli')">🔊</button></td>
+    <td>Os cabelos<br><span class="ipa">/i kaˈpel.li/</span><br><span class="pronuncia-guia">(I ca-PÉL-li)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 Os Verbos Reflexivos (I Verbi Riflessivi)</h4>
+  <p>Um verbo é reflexivo quando a ação que o sujeito faz recai sobre o próprio sujeito. Em português, dizemos "Eu <strong>me</strong> lavo", "Ele <strong>se</strong> veste". Em italiano, a lógica é a mesma. Reconhecemos um verbo reflexivo no infinitivo porque ele termina em <strong>-si</strong> (ex: <em>lavar<strong>si</strong>, svegliar<strong>si</strong>, vestir<strong>si</strong></em>).</p>
+  <p>Para conjugá-los, removemos o <strong>-si</strong>, conjugamos o verbo normalmente de acordo com sua terminação (-are, -ere, -ire) e colocamos a partícula reflexiva correspondente <strong>antes</strong> do verbo.</p>
+  
+  <h4>As Partículas Reflexivas</h4>
+  <table>
+      <tr><th>Sujeito</th><th>Partícula</th><th>Tradução</th></tr>
+      <tr><td>Io</td><td><strong>mi</strong> <button class="audio-btn" onclick="speak('mi')">🔊</button></td><td>me</td></tr>
+      <tr><td>Tu</td><td><strong>ti</strong> <button class="audio-btn" onclick="speak('ti')">🔊</button></td><td>te</td></tr>
+      <tr><td>Lui / Lei</td><td><strong>si</strong> <button class="audio-btn" onclick="speak('si')">🔊</button></td><td>se</td></tr>
+      <tr><td>Noi</td><td><strong>ci</strong> <button class="audio-btn" onclick="speak('ci')">🔊</button></td><td>nos</td></tr>
+      <tr><td>Voi</td><td><strong>vi</strong> <button class="audio-btn" onclick="speak('vi')">🔊</button></td><td>vos</td></tr>
+      <tr><td>Loro</td><td><strong>si</strong> <button class="audio-btn" onclick="speak('si')">🔊</button></td><td>se</td></tr>
+  </table>
+  
+  <h4>Exemplo: Conjugação do verbo LAVARSI (Lavar-se)</h4>
+   <table>
+    <tr><th>Pessoa</th><th>Frase Exemplo + Áudio</th><th>Tradução</th></tr>
+    <tr><td>Io</td><td>Io <strong>mi lavo</strong> <button class="audio-btn" onclick="speak('Io mi lavo')">🔊</button></td><td>Eu me lavo</td></tr>
+    <tr><td>Tu</td><td>Tu <strong>ti lavi</strong> <button class="audio-btn" onclick="speak('Tu ti lavi')">🔊</button></td><td>Tu te lavas</td></tr>
+    <tr><td>Lui/Lei</td><td>Lui <strong>si lava</strong> <button class="audio-btn" onclick="speak('Lui si lava')">🔊</button></td><td>Ele/Ela se lava</td></tr>
+    <tr><td>Noi</td><td>Noi <strong>ci laviamo</strong> <button class="audio-btn" onclick="speak('Noi ci laviamo')">🔊</button></td><td>Nós nos lavamos</td></tr>
+    <tr><td>Voi</td><td>Voi <strong>vi lavate</strong> <button class="audio-btn" onclick="speak('Voi vi lavate')">🔊</button></td><td>Vós vos lavais</td></tr>
+    <tr><td>Loro</td><td>Loro <strong>si lavano</strong> <button class="audio-btn" onclick="speak('Loro si lavano')">🔊</button></td><td>Eles/Elas se lavam</td></tr>
+  </table>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Io mi sveglio presto la mattina. <button class="audio-btn" onclick="speak('Io mi sveglio presto la mattina.')">🔊</button></td><td><span class="ipa">/ˈi.o mi ˈzveʎ.ʎo ˈprɛ.sto la matˈti.na/</span><br><span class="pronuncia-guia">(Í-o mi ZVÉ-lho PRÉS-to la mat-TÍ-na)</span></td><td>Eu acordo cedo de manhã.</td></tr>
+    <tr><td>2. A che ora ti svegli? <button class="audio-btn" onclick="speak('A che ora ti svegli?')">🔊</button></td><td><span class="ipa">/a ke ˈo.ra ti ˈzveʎ.ʎi/</span><br><span class="pronuncia-guia">(A ke Ô-ra ti ZVÉ-lhi?)</span></td><td>A que horas você acorda?</td></tr>
+    <tr><td>3. Lui si alza subito dal letto. <button class="audio-btn" onclick="speak('Lui si alza subito dal letto.')">🔊</button></td><td><span class="ipa">/ˈlu.i si ˈal.tsa ˈsu.bi.to dal ˈlɛt.to/</span><br><span class="pronuncia-guia">(LÚ-i si ÁL-tsa SÚ-bi-to dal LÉT-to)</span></td><td>Ele se levanta logo da cama.</td></tr>
+    <tr><td>4. Lei si lava la faccia con il sapone. <button class="audio-btn" onclick="speak('Lei si lava la faccia con il sapone.')">🔊</button></td><td><span class="ipa">/ˈlɛi si ˈla.va la ˈfat.tʃa kon il saˈpo.ne/</span><br><span class="pronuncia-guia">(Léi si LÁ-va la FÁ-tcha con il sa-PÔ-ne)</span></td><td>Ela lava o rosto com o sabonete.</td></tr>
+    <tr><td>5. Noi ci facciamo la doccia ogni giorno. <button class="audio-btn" onclick="speak('Noi ci facciamo la doccia ogni giorno.')">🔊</button></td><td><span class="ipa">/ˈnoi tʃi fatˈtʃa.mo la ˈdot.tʃa ˈoɲ.ɲi ˈdʒor.no/</span><br><span class="pronuncia-guia">(NÓI tchi fa-TCHÁ-mo la DÓT-tcha Ô-nhi DJÓR-no)</span></td><td>Nós tomamos banho todos os dias.</td></tr>
+    <tr><td>6. Voi vi vestite elegantemente. <button class="audio-btn" onclick="speak('Voi vi vestite elegantemente.')">🔊</button></td><td><span class="ipa">/ˈvoi vi veˈsti.te e.le.ɡan.teˈmen.te/</span><br><span class="pronuncia-guia">(VÓI vi ves-TÍ-te e-le-gan-te-MÊN-te)</span></td><td>Vocês se vestem elegantemente.</td></tr>
+    <tr><td>7. Loro si preparano per uscire. <button class="audio-btn" onclick="speak('Loro si preparano per uscire.')">🔊</button></td><td><span class="ipa">/ˈlo.ro si preˈpa.ra.no per uʃˈʃi.re/</span><br><span class="pronuncia-guia">(LÔ-ro si pre-PÁ-ra-no per u-SHÍ-re)</span></td><td>Eles se preparam para sair.</td></tr>
+    <tr><td>8. Mi lavo i denti con lo spazzolino. <button class="audio-btn" onclick="speak('Mi lavo i denti con lo spazzolino.')">🔊</button></td><td><span class="ipa">/mi ˈla.vo i ˈdɛn.ti kon lo spat.tsoˈli.no/</span><br><span class="pronuncia-guia">(Mi LÁ-vo i DÊN-ti con lo spa-tso-LÍ-no)</span></td><td>Eu escovo os dentes com a escova.</td></tr>
+    <tr><td>9. Ti pettini i capelli? <button class="audio-btn" onclick="speak('Ti pettini i capelli?')">🔊</button></td><td><span class="ipa">/ti ˈpɛt.ti.ni i kaˈpel.li/</span><br><span class="pronuncia-guia">(Ti PÉT-ti-ni i ca-PÉL-li?)</span></td><td>Você penteia o cabelo?</td></tr>
+    <tr><td>10. Lui si fa la barba ogni mattina. <button class="audio-btn" onclick="speak('Lui si fa la barba ogni mattina.')">🔊</button></td><td><span class="ipa">/ˈlu.i si fa la ˈbar.ba ˈoɲ.ɲi matˈti.na/</span><br><span class="pronuncia-guia">(LÚ-i si fa la BÁR-ba Ô-nhi mat-TÍ-na)</span></td><td>Ele faz a barba toda manhã.</td></tr>
+    <tr><td>11. Lei si trucca davanti allo specchio. <button class="audio-btn" onclick="speak('Lei si trucca davanti allo specchio.')">🔊</button></td><td><span class="ipa">/ˈlɛi si ˈtruk.ka daˈvan.ti al.lo ˈspɛk.kjo/</span><br><span class="pronuncia-guia">(Léi si TRÚK-ka da-VÁN-ti ál-lo SPÉK-kio)</span></td><td>Ela se maquia na frente do espelho.</td></tr>
+    <tr><td>12. Ci mettiamo il profumo. <button class="audio-btn" onclick="speak('Ci mettiamo il profumo.')">🔊</button></td><td><span class="ipa">/tʃi metˈtja.mo il proˈfu.mo/</span><br><span class="pronuncia-guia">(Tchi met-TIÁ-mo il pro-FÚ-mo)</span></td><td>Nós passamos perfume.</td></tr>
+    <tr><td>13. Vi asciugate con l'asciugamano. <button class="audio-btn" onclick="speak('Vi asciugate con l\'asciugamano.')">🔊</button></td><td><span class="ipa">/vi aʃ.ʃuˈɡa.te kon la.ʃu.ɡaˈma.no/</span><br><span class="pronuncia-guia">(Vi a-shu-GÁ-te con la-shu-ga-MÁ-no)</span></td><td>Vocês se secam com a toalha.</td></tr>
+    <tr><td>14. Loro si rilassano nella vasca da bagno. <button class="audio-btn" onclick="speak('Loro si rilassano nella vasca da bagno.')">🔊</button></td><td><span class="ipa">/ˈlo.ro si riˈlas.sa.no ˈnel.la ˈva.ska da ˈbaɲ.ɲo/</span><br><span class="pronuncia-guia">(LÔ-ro si ri-LÁS-sa-no NÉL-la VÁS-ca da BÁ-nho)</span></td><td>Eles relaxam na banheira.</td></tr>
+    <tr><td>15. Il mio bagno è piccolo ma pulito. <button class="audio-btn" onclick="speak('Il mio bagno è piccolo ma pulito.')">🔊</button></td><td><span class="ipa">/il ˈmi.o ˈbaɲ.ɲo ɛ ˈpik.ko.lo ma puˈli.to/</span><br><span class="pronuncia-guia">(Il MÍ-o BÁ-nho é PÍC-co-lo ma pu-LÍ-to)</span></td><td>Meu banheiro é pequeno mas limpo.</td></tr>
+    <tr><td>16. Dov'è la carta igienica? <button class="audio-btn" onclick="speak('Dov\'è la carta igienica?')">🔊</button></td><td><span class="ipa">/doˈvɛ la ˈkar.ta iˈdʒɛ.ni.ka/</span><br><span class="pronuncia-guia">(Do-VÉ la CÁR-ta i-DJÊ-ni-ca?)</span></td><td>Onde está o papel higiênico?</td></tr>
+    <tr><td>17. Il dentifricio è quasi finito. <button class="audio-btn" onclick="speak('Il dentifricio è quasi finito.')">🔊</button></td><td><span class="ipa">/il den.tiˈfri.tʃo ɛ ˈkwa.zi fiˈni.to/</span><br><span class="pronuncia-guia">(Il den-ti-FRÍ-tcho é CUÁ-zi fi-NÍ-to)</span></td><td>A pasta de dente está quase no fim.</td></tr>
+    <tr><td>18. Non mi piace fare la doccia fredda. <button class="audio-btn" onclick="speak('Non mi piace fare la doccia fredda.')">🔊</button></td><td><span class="ipa">/non mi ˈpja.tʃe ˈfa.re la ˈdot.tʃa ˈfred.da/</span><br><span class="pronuncia-guia">(Non mi PIÁ-tche FÁ-re la DÓT-tcha FRÉD-da)</span></td><td>Eu não gosto de tomar banho frio.</td></tr>
+    <tr><td>19. Ti sei ricordato di comprare il sapone? <button class="audio-btn" onclick="speak('Ti sei ricordato di comprare il sapone?')">🔊</button></td><td><span class="ipa">/ti ˈsɛi ri.korˈda.to di komˈpra.re il saˈpo.ne/</span><br><span class="pronuncia-guia">(Ti séi ri-cor-DÁ-to di com-PRÁ-re il sa-PÔ-ne?)</span></td><td>Você se lembrou de comprar o sabonete?</td></tr>
+    <tr><td>20. Ogni quanto ti tagli i capelli? <button class="audio-btn" onclick="speak('Ogni quanto ti tagli i capelli?')">🔊</button></td><td><span class="ipa">/ˈoɲ.ɲi ˈkwan.to ti ˈtaʎ.ʎi i kaˈpel.li/</span><br><span class="pronuncia-guia">(Ô-nhi QUÁN-to ti TÁ-lhi i ca-PÉL-li?)</span></td><td>Com que frequência você corta o cabelo?</td></tr>
+    <tr><td>21. Mi sento stanco stamattina. <button class="audio-btn" onclick="speak('Mi sento stanco stamattina.')">🔊</button></td><td><span class="ipa">/mi ˈsɛn.to ˈstaŋ.ko sta.matˈti.na/</span><br><span class="pronuncia-guia">(Mi SÊN-to STÁN-co sta-mat-TÍ-na)</span></td><td>Eu me sinto cansado esta manhã.</td></tr>
+    <tr><td>22. Come ti senti oggi? <button class="audio-btn" onclick="speak('Come ti senti oggi?')">🔊</button></td><td><span class="ipa">/ˈko.me ti ˈsɛn.ti ˈɔd.dʒi/</span><br><span class="pronuncia-guia">(CÔ-me ti SÊN-ti Ó-dji?)</span></td><td>Como você se sente hoje?</td></tr>
+    <tr><td>23. Non si ricorda il mio nome. <button class="audio-btn" onclick="speak('Non si ricorda il mio nome.')">🔊</button></td><td><span class="ipa">/non si riˈkɔr.da il ˈmi.o ˈno.me/</span><br><span class="pronuncia-guia">(Non si ri-CÓR-da il MÍ-o NÔ-me)</span></td><td>Ele/Ela não se lembra do meu nome.</td></tr>
+    <tr><td>24. Ci vediamo più tardi. <button class="audio-btn" onclick="speak('Ci vediamo più tardi.')">🔊</button></td><td><span class="ipa">/tʃi veˈdja.mo ˈpju ˈtar.di/</span><br><span class="pronuncia-guia">(Tchi ve-DIÁ-mo piú TÁR-di)</span></td><td>A gente se vê mais tarde.</td></tr>
+    <tr><td>25. Vi divertite alla festa? <button class="audio-btn" onclick="speak('Vi divertite alla festa?')">🔊</button></td><td><span class="ipa">/vi di.verˈti.te ˈal.la ˈfɛ.sta/</span><br><span class="pronuncia-guia">(Vi di-ver-TÍ-te ÁL-la FÉS-ta?)</span></td><td>Vocês se divertem na festa?</td></tr>
+    <tr><td>26. Si chiamano Marco e Giulia. <button class="audio-btn" onclick="speak('Si chiamano Marco e Giulia.')">🔊</button></td><td><span class="ipa">/si ˈkja.ma.no ˈmar.ko e ˈdʒu.lja/</span><br><span class="pronuncia-guia">(Si QUIÁ-ma-no MÁR-co e DJÚ-lia)</span></td><td>Eles se chamam Marco e Giulia.</td></tr>
+    <tr><td>27. L'acqua dal rubinetto è fredda. <button class="audio-btn" onclick="speak('L\'acqua dal rubinetto è fredda.')">🔊</button></td><td><span class="ipa">/ˈlak.kwa dal ru.biˈnet.to ɛ ˈfred.da/</span><br><span class="pronuncia-guia">(LÁK-qua dal ru-bi-NÉT-to é FRÉD-da)</span></td><td>A água da torneira está fria.</td></tr>
+    <tr><td>28. Uso la spazzola per i capelli. <button class="audio-btn" onclick="speak('Uso la spazzola per i capelli.')">🔊</button></td><td><span class="ipa">/ˈu.zo la ˈspat.tso.la per i kaˈpel.li/</span><br><span class="pronuncia-guia">(Ú-zo la SPÁT-tso-la per i ca-PÉL-li)</span></td><td>Eu uso a escova para o cabelo.</td></tr>
+    <tr><td>29. Mi metto il pigiama per dormire. <button class="audio-btn" onclick="speak('Mi metto il pigiama per dormire.')">🔊</button></td><td><span class="ipa">/mi ˈmet.to il piˈdʒa.ma per dorˈmi.re/</span><br><span class="pronuncia-guia">(Mi MÉT-to il pi-DJÁ-ma per dor-MÍ-re)</span></td><td>Eu visto o pijama para dormir.</td></tr>
+    <tr><td>30. Di solito mi addormento tardi. <button class="audio-btn" onclick="speak('Di solito mi addormento tardi.')">🔊</button></td><td><span class="ipa">/di ˈsɔ.li.to mi ad.dorˈmen.to ˈtar.di/</span><br><span class="pronuncia-guia">(Di SÓ-li-to mi ad-dor-MÊN-to TÁR-di)</span></td><td>Geralmente eu adormeço tarde.</td></tr>
+    <tr><td>31. Mia sorella si lamenta sempre. <button class="audio-btn" onclick="speak('Mia sorella si lamenta sempre.')">🔊</button></td><td><span class="ipa">/ˈmi.a soˈɾɛl.la si laˈmen.ta ˈsɛm.pre/</span><br><span class="pronuncia-guia">(MÍ-a so-RÉL-la si la-MÊN-ta SÊM-pre)</span></td><td>Minha irmã se queixa sempre.</td></tr>
+    <tr><td>32. Dobbiamo sbrigarci! <button class="audio-btn" onclick="speak('Dobbiamo sbrigarci!')">🔊</button></td><td><span class="ipa">/dobˈbja.mo zbriˈɡar.tʃi/</span><br><span class="pronuncia-guia">(Dob-BIÁ-mo zbri-GÁR-tchi!)</span></td><td>Temos que nos apressar!</td></tr>
+    <tr><td>33. Vi siete dimenticati le chiavi. <button class="audio-btn" onclick="speak('Vi siete dimenticati le chiavi.')">🔊</button></td><td><span class="ipa">/vi ˈsjɛ.te di.men.tiˈka.ti le ˈkja.vi/</span><br><span class="pronuncia-guia">(Vi SIÉ-te di-men-ti-CÁ-ti le QUIÁ-vi)</span></td><td>Vocês se esqueceram das chaves.</td></tr>
+    <tr><td>34. Mi piace guardarmi allo specchio. <button class="audio-btn" onclick="speak('Mi piace guardarmi allo specchio.')">🔊</button></td><td><span class="ipa">/mi ˈpja.tʃe ɡwarˈdar.mi al.lo ˈspɛk.kjo/</span><br><span class="pronuncia-guia">(Mi PIÁ-tche guar-DÁR-mi ál-lo SPÉK-kio)</span></td><td>Eu gosto de me olhar no espelho.</td></tr>
+    <tr><td>35. Non ti preoccupare. <button class="audio-btn" onclick="speak('Non ti preoccupare.')">🔊</button></td><td><span class="ipa">/non ti pre.ok.kuˈpa.re/</span><br><span class="pronuncia-guia">(Non ti pre-ok-ku-PÁ-re)</span></td><td>Não se preocupe.</td></tr>
+    <tr><td>36. Si arrabbia facilmente. <button class="audio-btn" onclick="speak('Si arrabbia facilmente.')">🔊</button></td><td><span class="ipa">/si arˈrab.bja fa.tʃilˈmen.te/</span><br><span class="pronuncia-guia">(Si ar-RÁB-bia fa-tchil-MÊN-te)</span></td><td>Ele/Ela se zanga facilmente.</td></tr>
+    <tr><td>37. Ci annoiamo a casa. <button class="audio-btn" onclick="speak('Ci annoiamo a casa.')">🔊</button></td><td><span class="ipa">/tʃi an.noˈja.mo a ˈka.za/</span><br><span class="pronuncia-guia">(Tchi an-noi-Á-mo a KÁ-za)</span></td><td>Nós nos entediamos em casa.</td></tr>
+    <tr><td>38. L'asciugamano è bagnato. <button class="audio-btn" onclick="speak('L\'asciugamano è bagnato.')">🔊</button></td><td><span class="ipa">/la.ʃu.ɡaˈma.no ɛ baɲˈɲa.to/</span><br><span class="pronuncia-guia">(La-shu-ga-MÁ-no é ba-NHÁ-to)</span></td><td>A toalha está molhada.</td></tr>
+    <tr><td>39. Voglio comprarmi un profumo nuovo. <button class="audio-btn" onclick="speak('Voglio comprarmi un profumo nuovo.')">🔊</button></td><td><span class="ipa">/ˈvɔʎ.ʎo komˈprar.mi un proˈfu.mo ˈnwɔ.vo/</span><br><span class="pronuncia-guia">(VÓ-lho com-PRÁR-mi un pro-FÚ-mo NUÔ-vo)</span></td><td>Quero comprar um perfume novo para mim.</td></tr>
+    <tr><td>40. Dopo la doccia, mi metto la crema. <button class="audio-btn" onclick="speak('Dopo la doccia, mi metto la crema.')">🔊</button></td><td><span class="ipa">/ˈdɔ.po la ˈdot.tʃa mi ˈmet.to la ˈkrɛ.ma/</span><br><span class="pronuncia-guia">(DÔ-po la DÓT-tcha, mi MÉT-to la CRÉ-ma)</span></td><td>Depois do banho, eu passo o creme.</td></tr>
+    <tr><td>41. Ti sei lavato le mani? <button class="audio-btn" onclick="speak('Ti sei lavato le mani?')">🔊</button></td><td><span class="ipa">/ti ˈsɛi laˈva.to le ˈma.ni/</span><br><span class="pronuncia-guia">(Ti séi la-VÁ-to le MÁ-ni?)</span></td><td>Você lavou as mãos?</td></tr>
+    <tr><td>42. Si è addormentato sul divano. <button class="audio-btn" onclick="speak('Si è addormentato sul divano.')">🔊</button></td><td><span class="ipa">/si ɛ ad.dor.menˈta.to sul diˈva.no/</span><br><span class="pronuncia-guia">(Si é ad-dor-men-TÁ-to sul di-VÁ-no)</span></td><td>Ele adormeceu no sofá.</td></tr>
+    <tr><td>43. Ci siamo persi in città. <button class="audio-btn" onclick="speak('Ci siamo persi in città.')">🔊</button></td><td><span class="ipa">/tʃi ˈsja.mo ˈpɛr.si in tʃitˈta/</span><br><span class="pronuncia-guia">(Tchi SIÁ-mo PÉR-si in tchi-TÁ)</span></td><td>Nós nos perdemos na cidade.</td></tr>
+    <tr><td>44. La mattina mi piace rilassarmi. <button class="audio-btn" onclick="speak('La mattina mi piace rilassarmi.')">🔊</button></td><td><span class="ipa">/la matˈti.na mi ˈpja.tʃe ri.lasˈsar.mi/</span><br><span class="pronuncia-guia">(La mat-TÍ-na mi PIÁ-tche ri-las-SÁR-mi)</span></td><td>De manhã eu gosto de relaxar.</td></tr>
+    <tr><td>45. Non devi vergognarti. <button class="audio-btn" onclick="speak('Non devi vergognarti.')">🔊</button></td><td><span class="ipa">/non ˈde.vi ver.ɡoɲˈɲar.ti/</span><br><span class="pronuncia-guia">(Non DÊ-vi ver-go-NHÁR-ti)</span></td><td>Você não deve se envergonhar.</td></tr>
+    <tr><td>46. Bisogna lavarsi i denti dopo i pasti. <button class="audio-btn" onclick="speak('Bisogna lavarsi i denti dopo i pasti.')">🔊</button></td><td><span class="ipa">/biˈzoɲ.ɲa laˈvar.si i ˈdɛn.ti ˈdɔ.po i ˈpa.sti/</span><br><span class="pronuncia-guia">(Bi-ZÔ-nha la-VÁR-si i DÊN-ti DÔ-po i PÁS-ti)</span></td><td>É preciso escovar os dentes depois das refeições.</td></tr>
+    <tr><td>47. Quando ti sei sposato? <button class="audio-btn" onclick="speak('Quando ti sei sposato?')">🔊</button></td><td><span class="ipa">/ˈkwan.do ti ˈsɛi spoˈza.to/</span><br><span class="pronuncia-guia">(QUÁN-do ti séi spo-ZÁ-to?)</span></td><td>Quando você se casou?</td></tr>
+    <tr><td>48. Si sono lasciati il mese scorso. <button class="audio-btn" onclick="speak('Si sono lasciati il mese scorso.')">🔊</button></td><td><span class="ipa">/si ˈso.no laʃˈʃa.ti il ˈme.ze ˈskor.so/</span><br><span class="pronuncia-guia">(Si SÔ-no la-SHÁ-ti il MÊ-ze SCÓR-so)</span></td><td>Eles se separaram no mês passado.</td></tr>
+    <tr><td>49. Mi sono laureato in legge. <button class="audio-btn" onclick="speak('Mi sono laureato in legge.')">🔊</button></td><td><span class="ipa">/mi ˈso.no lau.reˈa.to in ˈlɛd.dʒe/</span><br><span class="pronuncia-guia">(Mi SÔ-no lau-re-Á-to in LÉ-dje)</span></td><td>Eu me formei em direito.</td></tr>
+    <tr><td>50. Ci siamo conosciuti all'università. <button class="audio-btn" onclick="speak('Ci siamo conosciuti all\'università.')">🔊</button></td><td><span class="ipa">/tʃi ˈsja.mo ko.noʃˈʃu.ti al.lu.ni.ver.siˈta/</span><br><span class="pronuncia-guia">(Tchi SIÁ-mo co-no-SHÚ-ti ál-lu-ni-ver-si-TÁ)</span></td><td>Nós nos conhecemos na universidade.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: Il Bagno Italiano</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Quando un straniero entra per la prima volta in un bagno italiano, specialmente in una casa, nota quasi sempre un elemento curioso: il bidet. Questo sanitario, che si trova accanto al water, è un elemento assolutamente standard e indispensabile per l'igiene personale degli italiani. L'idea di non usarlo dopo essere andati in bagno è considerata poco igienica. Mentre in molte culture si usa principalmente la carta igienica, in Italia si completa la pulizia con acqua e sapone grazie al bidet. Questa abitudine è così radicata che gli italiani all'estero spesso si lamentano della sua assenza negli hotel e nelle case. Oltre al bidet, il bagno italiano è generalmente funzionale. Spesso non è molto grande, ma è sempre completo. La doccia è più comune della vasca da bagno nelle case moderne. Capire l'importanza del bidet è un piccolo ma significativo passo per comprendere le abitudini quotidiane e il concetto di pulizia nella cultura italiana.
+</p>
+<p><strong>Pergunta:</strong> Qual item é considerado indispensável em um banheiro italiano, segundo o texto?</p>
+<ol type="A">
+  <li>Uma banheira muito grande (la vasca da bagno).</li>
+  <li>O bidê (il bidet).</li>
+  <li>Dois chuveiros (due docce).</li>
+</ol>
+<p><strong>Gabarito:</strong> <span class="gabarito-oculto">Resposta correta: B</span></p>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Complete com a partícula reflexiva correta: "Io ____ sveglio alle sette." -> <span class="gabarito-oculto">mi</span></li>
+    <li>Conjugue o verbo entre parênteses: "Noi (prepararsi) per la cena." -> <span class="gabarito-oculto">ci prepariamo</span></li>
+    <li>Complete com a partícula reflexiva correta: "Come ____ chiami?" -> <span class="gabarito-oculto">ti</span></li>
+    <li>Traduza para o italiano: "Eles se vestem." -> <span class="gabarito-oculto">Loro si vestono.</span></li>
+    <li>Conjugue o verbo entre parênteses: "I bambini (divertirsi) al parco." -> <span class="gabarito-oculto">si divertono</span></li>
+    <li>Complete com a partícula reflexiva correta: "Voi ____ lavate le mani prima di mangiare?" -> <span class="gabarito-oculto">vi</span></li>
+    <li>Traduza para o italiano: "Ela não se maquia." -> <span class="gabarito-oculto">Lei non si trucca.</span></li>
+    <li>Conjugue o verbo entre parênteses: "Tu (sentirsi) bene oggi?" -> <span class="gabarito-oculto">ti senti</span></li>
+    <li>Complete com a partícula reflexiva correta: "Marco ____ fa la barba." -> <span class="gabarito-oculto">si</span></li>
+    <li>Traduza para o italiano: "Nós nos vemos amanhã." -> <span class="gabarito-oculto">Ci vediamo domani.</span></li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: Os Dois Sons da Letra Z (Zeta)</h4>
+  <p>A letra 'Z' em italiano tem dois sons principais, e a diferença é sutil. A melhor forma de aprender é com a prática e a escuta.</p>
+  <ul>
+    <li><strong>Z Suave ou Sonora (som de /dz/):</strong> É como um "dz" vibrante. Pense no som da abelha.
+      <ul>
+        <li>Ex: <strong>Z</strong>aino (DZÁ-i-no - mochila), A<strong>z</strong>urro (A-DZÚR-ro - azul), Me<strong>z</strong>o (MÉ-dzo - meio)</li>
+      </ul>
+    </li>
+    <li><strong>Z Forte ou Surda (som de /ts/):</strong> É como o "ts" em "pizza". É um som mais seco e rápido.
+      <ul>
+        <li>Ex: Can<strong>z</strong>one (Can-TSÔ-ne - canção), Sta<strong>z</strong>ione (Sta-TSIÔ-ne - estação), Gra<strong>z</strong>ie (GRÁ-tsie - obrigado)</li>
+      </ul>
+    </li>
+  </ul>
+  <p>Não se preocupe em acertar sempre no início. Com o tempo, seu ouvido vai se acostumar com a diferença!</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>A Indispensável Presença do Bidê</h4>
+  <p>Como vimos no texto, o bidê (<em>il bidet</em>) é onipresente na Itália. Para os italianos, ele não é um luxo, mas uma necessidade absoluta para a higiene diária. A ausência de um bidê em banheiros de outros países é uma fonte constante de espanto e até de desconforto para eles. Uma lei italiana de 1975 tornou obrigatória a instalação de um bidê em toda casa nova. Isso mostra o quão profundamente essa prática está enraizada na cultura local. Portanto, se você for morar na Itália ou ficar na casa de italianos, familiarize-se com o uso do bidê – ele é um símbolo do padrão italiano de limpeza e bem-estar.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>O vocabulário do <strong>banheiro</strong> e da <strong>higiene</strong> é crucial para descrever a rotina.</li>
+  <li>Os <strong>verbos reflexivos</strong> indicam que a ação recai sobre o sujeito (<em>lavarsi, svegliarsi</em>).</li>
+  <li>Para conjugar um verbo reflexivo, usa-se a partícula correta (<strong>mi, ti, si, ci, vi, si</strong>) antes do verbo conjugado.</li>
+  <li>Muitos verbos que descrevem a rotina diária e os sentimentos são reflexivos em italiano.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Descreva sua rotina matinal em 3 ou 4 frases curtas, usando pelo menos três verbos reflexivos diferentes. Exemplo: <em>"Io mi sveglio alle sette. Poi mi faccio la doccia e mi vesto."</em>. Use o vocabulário e a gramática da aula de hoje. <em>Buona fortuna!</em> (Boa sorte!)</p>
+
+</body>
+</html>
